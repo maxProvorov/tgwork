@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fictional Atom Jobs</title>
+  <link href="https://atom.example.org/jobs"/>
+  <updated>2025-11-27T12:00:00Z</updated>
+  <id>urn:uuid:0f7c5d4a-6cb8-4b7b-9f4e-7a1d2c3b4a50</id>
+  <entry>
+    <title>Go Platform Engineer</title>
+    <link rel="alternate" href="https://atom.example.org/jobs/go-platform"/>
+    <id>urn:uuid:atom-001</id>
+    <published>2025-11-25T08:00:00Z</published>
+    <updated>2025-11-26T09:00:00Z</updated>
+    <summary type="html">&lt;p&gt;Operate Kubernetes and Go services for a fictional team.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Site Reliability Engineer</title>
+    <link href="https://atom.example.org/jobs/sre"/>
+    <id>urn:uuid:atom-002</id>
+    <updated>2025-11-27T10:30:00+01:00</updated>
+    <content type="html">&lt;p&gt;Keep the platform observable and reliable.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:uuid:atom-004</id>
+    <link href="https://atom.example.org/jobs/qa-automation"/>
+    <updated>2025-11-24T06:00:00Z</updated>
+    <summary type="html">&lt;p&gt;QA Automation Engineer for a fictional product team.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>iOS Engineer</title>
+    <link href="/jobs/ios"/>
+    <id>urn:uuid:atom-003</id>
+    <updated>2025-11-28T07:00:00Z</updated>
+    <summary>Swift and SwiftUI. Relative links are not usable job URLs.</summary>
+  </entry>
+</feed>

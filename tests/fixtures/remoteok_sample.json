@@ -1,0 +1,67 @@
+[
+  {
+    "legal": "Remote OK API terms: jobs may be displayed with attribution and a link back to the original Remote OK posting. This fictional fixture is for offline tests only."
+  },
+  {
+    "id": "1005",
+    "slug": "staff-platform-engineer-aurora",
+    "company": "Aurora Systems",
+    "position": "Staff Platform Engineer",
+    "tags": ["kubernetes", "go", "platform"],
+    "description": "<p>Own the Kubernetes platform used by a fictional product team.</p><p>Remote, UTC-3 to UTC+3.</p>",
+    "location": "Worldwide",
+    "salary_min": 130000,
+    "salary_max": 170000,
+    "url": "https://remoteok.com/remote-jobs/remote-staff-platform-engineer-aurora-1005",
+    "apply_url": "https://aurora.example/jobs/1005"
+  },
+  {
+    "id": "1004",
+    "slug": "senior-python-engineer-acme",
+    "company": "Acme Remote",
+    "position": "Senior Python Engineer",
+    "tags": ["python", "fastapi", "remote"],
+    "description": "<p>Build APIs with <strong>Python</strong> &amp; FastAPI.</p><p>Fully remote.</p>",
+    "location": "Europe",
+    "salary_min": 90000,
+    "salary_max": 130000,
+    "date": "2025-11-26T12:00:00+02:00",
+    "apply_url": "https://acme.example/jobs/1004"
+  },
+  {
+    "id": "1003",
+    "slug": "frontend-engineer-cedar",
+    "company": "Cedar Stack",
+    "position": "Frontend Engineer",
+    "tags": ["react", "typescript"],
+    "description": "<div>Build accessible interfaces with React &amp; TypeScript.</div>",
+    "location": "Remote",
+    "date": "2025-11-24T10:30:00Z",
+    "url": "https://remoteok.com/remote-jobs/remote-frontend-engineer-cedar-1003"
+  },
+  {
+    "id": "1002",
+    "slug": "data-engineer-blue-harbor",
+    "company": "Blue Harbor",
+    "position": "Data Engineer (Remote)",
+    "tags": ["data", "python", "sql"],
+    "description": "Design batch and streaming pipelines with Python and SQL. Fictional vacancy for tests.",
+    "location": "Worldwide",
+    "date": 1763802900,
+    "url": "https://remoteok.com/remote-jobs/remote-data-engineer-blue-harbor-1002"
+  },
+  {
+    "id": "1001",
+    "slug": "python-backend-engineer-northwind",
+    "company": "Northwind Labs",
+    "position": "Python Backend Engineer",
+    "tags": ["python", "django", "postgresql"],
+    "description": "<p>Build internal APIs with <strong>Django</strong> and PostgreSQL.</p><p>Remote within Europe.</p>",
+    "location": "Europe",
+    "salary_min": 60000,
+    "salary_max": 80000,
+    "date": "2025-11-20T08:00:00+00:00",
+    "url": "https://remoteok.com/remote-jobs/remote-python-backend-engineer-northwind-1001",
+    "apply_url": "https://northwind.example/jobs/1001"
+  }
+]

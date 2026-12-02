@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Fictional Remote Jobs</title>
+    <link>https://jobs.example.org/</link>
+    <description>Safe fictional feed used by offline RSS adapter tests.</description>
+    <language>en</language>
+    <item>
+      <title>Senior Python Developer</title>
+      <link>https://jobs.example.org/jobs/senior-python-developer</link>
+      <guid isPermaLink="false">rss-python-001</guid>
+      <pubDate>Mon, 24 Nov 2025 10:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Design and ship <strong>Python</strong> services.</p><p>Remote in EU.</p>]]></description>
+    </item>
+    <item>
+      <title>Rust Backend Engineer</title>
+      <link>https://jobs.example.org/jobs/rust-backend-engineer</link>
+      <guid>https://jobs.example.org/jobs/rust-backend-engineer</guid>
+      <pubDate>Tue, 25 Nov 2025 11:30:00 GMT</pubDate>
+      <content:encoded><![CDATA[<div>Own a <em>Rust</em> ingestion pipeline.</div><script>alert('not displayed')</script>]]></content:encoded>
+    </item>
+    <item>
+      <title>Data Engineer (Remote)</title>
+      <link>https://jobs.example.org/jobs/data-engineer</link>
+      <guid isPermaLink="false">rss-data-003</guid>
+      <pubDate>Wed, 26 Nov 2025 08:15:00 GMT</pubDate>
+      <description>Build batch and streaming pipelines with Python and SQL.</description>
+    </item>
+    <item>
+      <title>Frontend Developer</title>
+      <link>https://jobs.example.org/jobs/frontend-developer</link>
+      <guid isPermaLink="false">rss-frontend-004</guid>
+      <pubDate>Thu, 27 Nov 2025 09:45:00 GMT</pubDate>
+      <description>React and TypeScript. Fully remote.</description>
+    </item>
+  </channel>
+</rss>
